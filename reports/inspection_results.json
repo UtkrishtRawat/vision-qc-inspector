@@ -1,0 +1,386 @@
+{
+  "summary": {
+    "total": 12,
+    "passed": 2,
+    "failed": 10,
+    "defect_counts": {
+      "dent_blob": 2,
+      "edge_damage": 2,
+      "extra_hole": 2,
+      "missing_hole": 2,
+      "scratch": 2
+    }
+  },
+  "results": [
+    {
+      "filename": "clean_01.pgm",
+      "status": "pass",
+      "defects": [],
+      "measurements": {
+        "image_width_px": 160,
+        "image_height_px": 120,
+        "part_min_x": 20,
+        "part_min_y": 25,
+        "part_width_px": 120,
+        "part_height_px": 70,
+        "part_area_px": 7804,
+        "part_bbox_area_px": 8400,
+        "part_fill_ratio": 0.929,
+        "expected_holes": 4,
+        "matched_holes": 4,
+        "extra_holes": 0,
+        "interior_dark_components": 4,
+        "unexplained_missing_area_px": 0,
+        "defect_count": 0
+      }
+    },
+    {
+      "filename": "clean_02.pgm",
+      "status": "pass",
+      "defects": [],
+      "measurements": {
+        "image_width_px": 160,
+        "image_height_px": 120,
+        "part_min_x": 20,
+        "part_min_y": 25,
+        "part_width_px": 120,
+        "part_height_px": 70,
+        "part_area_px": 7804,
+        "part_bbox_area_px": 8400,
+        "part_fill_ratio": 0.929,
+        "expected_holes": 4,
+        "matched_holes": 4,
+        "extra_holes": 0,
+        "interior_dark_components": 4,
+        "unexplained_missing_area_px": 0,
+        "defect_count": 0
+      }
+    },
+    {
+      "filename": "dent_blob_01.pgm",
+      "status": "fail",
+      "defects": [
+        {
+          "type": "dent_blob",
+          "detail": "A dark surface region does not match the expected hole shape.",
+          "measurements": {
+            "centroid_x": 80.0,
+            "centroid_y": 60.0,
+            "area_px": 361,
+            "width_px": 27,
+            "height_px": 19,
+            "extent": 0.704
+          }
+        }
+      ],
+      "measurements": {
+        "image_width_px": 160,
+        "image_height_px": 120,
+        "part_min_x": 20,
+        "part_min_y": 25,
+        "part_width_px": 120,
+        "part_height_px": 70,
+        "part_area_px": 7443,
+        "part_bbox_area_px": 8400,
+        "part_fill_ratio": 0.8861,
+        "expected_holes": 4,
+        "matched_holes": 4,
+        "extra_holes": 0,
+        "interior_dark_components": 5,
+        "unexplained_missing_area_px": 0,
+        "defect_count": 1
+      }
+    },
+    {
+      "filename": "dent_blob_02.pgm",
+      "status": "fail",
+      "defects": [
+        {
+          "type": "dent_blob",
+          "detail": "A dark surface region does not match the expected hole shape.",
+          "measurements": {
+            "centroid_x": 80.0,
+            "centroid_y": 60.0,
+            "area_px": 361,
+            "width_px": 27,
+            "height_px": 19,
+            "extent": 0.704
+          }
+        }
+      ],
+      "measurements": {
+        "image_width_px": 160,
+        "image_height_px": 120,
+        "part_min_x": 20,
+        "part_min_y": 25,
+        "part_width_px": 120,
+        "part_height_px": 70,
+        "part_area_px": 7443,
+        "part_bbox_area_px": 8400,
+        "part_fill_ratio": 0.8861,
+        "expected_holes": 4,
+        "matched_holes": 4,
+        "extra_holes": 0,
+        "interior_dark_components": 5,
+        "unexplained_missing_area_px": 0,
+        "defect_count": 1
+      }
+    },
+    {
+      "filename": "edge_damage_01.pgm",
+      "status": "fail",
+      "defects": [
+        {
+          "type": "edge_damage",
+          "detail": "A noticeable part of the plate outline is missing.",
+          "measurements": {
+            "missing_area_px": 192
+          }
+        }
+      ],
+      "measurements": {
+        "image_width_px": 160,
+        "image_height_px": 120,
+        "part_min_x": 20,
+        "part_min_y": 25,
+        "part_width_px": 120,
+        "part_height_px": 70,
+        "part_area_px": 7612,
+        "part_bbox_area_px": 8400,
+        "part_fill_ratio": 0.9062,
+        "expected_holes": 4,
+        "matched_holes": 4,
+        "extra_holes": 0,
+        "interior_dark_components": 4,
+        "unexplained_missing_area_px": 192,
+        "defect_count": 1
+      }
+    },
+    {
+      "filename": "edge_damage_02.pgm",
+      "status": "fail",
+      "defects": [
+        {
+          "type": "edge_damage",
+          "detail": "A noticeable part of the plate outline is missing.",
+          "measurements": {
+            "missing_area_px": 192
+          }
+        }
+      ],
+      "measurements": {
+        "image_width_px": 160,
+        "image_height_px": 120,
+        "part_min_x": 20,
+        "part_min_y": 25,
+        "part_width_px": 120,
+        "part_height_px": 70,
+        "part_area_px": 7612,
+        "part_bbox_area_px": 8400,
+        "part_fill_ratio": 0.9062,
+        "expected_holes": 4,
+        "matched_holes": 4,
+        "extra_holes": 0,
+        "interior_dark_components": 4,
+        "unexplained_missing_area_px": 192,
+        "defect_count": 1
+      }
+    },
+    {
+      "filename": "extra_hole_01.pgm",
+      "status": "fail",
+      "defects": [
+        {
+          "type": "extra_hole",
+          "detail": "A hole-like region was found away from the expected hole positions.",
+          "measurements": {
+            "centroid_x": 80.0,
+            "centroid_y": 60.0,
+            "area_px": 113
+          }
+        }
+      ],
+      "measurements": {
+        "image_width_px": 160,
+        "image_height_px": 120,
+        "part_min_x": 20,
+        "part_min_y": 25,
+        "part_width_px": 120,
+        "part_height_px": 70,
+        "part_area_px": 7691,
+        "part_bbox_area_px": 8400,
+        "part_fill_ratio": 0.9156,
+        "expected_holes": 4,
+        "matched_holes": 4,
+        "extra_holes": 1,
+        "interior_dark_components": 5,
+        "unexplained_missing_area_px": 0,
+        "defect_count": 1
+      }
+    },
+    {
+      "filename": "extra_hole_02.pgm",
+      "status": "fail",
+      "defects": [
+        {
+          "type": "extra_hole",
+          "detail": "A hole-like region was found away from the expected hole positions.",
+          "measurements": {
+            "centroid_x": 80.0,
+            "centroid_y": 60.0,
+            "area_px": 113
+          }
+        }
+      ],
+      "measurements": {
+        "image_width_px": 160,
+        "image_height_px": 120,
+        "part_min_x": 20,
+        "part_min_y": 25,
+        "part_width_px": 120,
+        "part_height_px": 70,
+        "part_area_px": 7691,
+        "part_bbox_area_px": 8400,
+        "part_fill_ratio": 0.9156,
+        "expected_holes": 4,
+        "matched_holes": 4,
+        "extra_holes": 1,
+        "interior_dark_components": 5,
+        "unexplained_missing_area_px": 0,
+        "defect_count": 1
+      }
+    },
+    {
+      "filename": "missing_hole_01.pgm",
+      "status": "fail",
+      "defects": [
+        {
+          "type": "missing_hole",
+          "detail": "No drilled hole was found at an expected position.",
+          "measurements": {
+            "expected_x": 120,
+            "expected_y": 75
+          }
+        }
+      ],
+      "measurements": {
+        "image_width_px": 160,
+        "image_height_px": 120,
+        "part_min_x": 20,
+        "part_min_y": 25,
+        "part_width_px": 120,
+        "part_height_px": 70,
+        "part_area_px": 7953,
+        "part_bbox_area_px": 8400,
+        "part_fill_ratio": 0.9468,
+        "expected_holes": 4,
+        "matched_holes": 3,
+        "extra_holes": 0,
+        "interior_dark_components": 3,
+        "unexplained_missing_area_px": 0,
+        "defect_count": 1
+      }
+    },
+    {
+      "filename": "missing_hole_02.pgm",
+      "status": "fail",
+      "defects": [
+        {
+          "type": "missing_hole",
+          "detail": "No drilled hole was found at an expected position.",
+          "measurements": {
+            "expected_x": 120,
+            "expected_y": 45
+          }
+        }
+      ],
+      "measurements": {
+        "image_width_px": 160,
+        "image_height_px": 120,
+        "part_min_x": 20,
+        "part_min_y": 25,
+        "part_width_px": 120,
+        "part_height_px": 70,
+        "part_area_px": 7953,
+        "part_bbox_area_px": 8400,
+        "part_fill_ratio": 0.9468,
+        "expected_holes": 4,
+        "matched_holes": 3,
+        "extra_holes": 0,
+        "interior_dark_components": 3,
+        "unexplained_missing_area_px": 0,
+        "defect_count": 1
+      }
+    },
+    {
+      "filename": "scratch_01.pgm",
+      "status": "fail",
+      "defects": [
+        {
+          "type": "scratch",
+          "detail": "A dark surface region does not match the expected hole shape.",
+          "measurements": {
+            "centroid_x": 81.0,
+            "centroid_y": 61.0,
+            "area_px": 143,
+            "width_px": 49,
+            "height_px": 45,
+            "extent": 0.065
+          }
+        }
+      ],
+      "measurements": {
+        "image_width_px": 160,
+        "image_height_px": 120,
+        "part_min_x": 20,
+        "part_min_y": 25,
+        "part_width_px": 120,
+        "part_height_px": 70,
+        "part_area_px": 7661,
+        "part_bbox_area_px": 8400,
+        "part_fill_ratio": 0.912,
+        "expected_holes": 4,
+        "matched_holes": 4,
+        "extra_holes": 0,
+        "interior_dark_components": 5,
+        "unexplained_missing_area_px": 0,
+        "defect_count": 1
+      }
+    },
+    {
+      "filename": "scratch_02.pgm",
+      "status": "fail",
+      "defects": [
+        {
+          "type": "scratch",
+          "detail": "A dark surface region does not match the expected hole shape.",
+          "measurements": {
+            "centroid_x": 81.0,
+            "centroid_y": 61.0,
+            "area_px": 143,
+            "width_px": 49,
+            "height_px": 45,
+            "extent": 0.065
+          }
+        }
+      ],
+      "measurements": {
+        "image_width_px": 160,
+        "image_height_px": 120,
+        "part_min_x": 20,
+        "part_min_y": 25,
+        "part_width_px": 120,
+        "part_height_px": 70,
+        "part_area_px": 7661,
+        "part_bbox_area_px": 8400,
+        "part_fill_ratio": 0.912,
+        "expected_holes": 4,
+        "matched_holes": 4,
+        "extra_holes": 0,
+        "interior_dark_components": 5,
+        "unexplained_missing_area_px": 0,
+        "defect_count": 1
+      }
+    }
+  ]
+}

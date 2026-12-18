@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vision-qc-inspector"
+version = "0.1.0"
+description = "Rule-based visual inspection for synthetic sheet-metal parts"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Utkrisht Rawat" }]
+dependencies = []
+
+[project.scripts]
+vision-qc = "vision_qc.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

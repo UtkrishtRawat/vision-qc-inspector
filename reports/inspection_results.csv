@@ -1,0 +1,13 @@
+filename,status,defect_types,defect_count,part_width_px,part_height_px,matched_holes,extra_holes,part_fill_ratio,unexplained_missing_area_px
+clean_01.pgm,pass,,0,120,70,4,0,0.929,0
+clean_02.pgm,pass,,0,120,70,4,0,0.929,0
+dent_blob_01.pgm,fail,dent_blob,1,120,70,4,0,0.8861,0
+dent_blob_02.pgm,fail,dent_blob,1,120,70,4,0,0.8861,0
+edge_damage_01.pgm,fail,edge_damage,1,120,70,4,0,0.9062,192
+edge_damage_02.pgm,fail,edge_damage,1,120,70,4,0,0.9062,192
+extra_hole_01.pgm,fail,extra_hole,1,120,70,4,1,0.9156,0
+extra_hole_02.pgm,fail,extra_hole,1,120,70,4,1,0.9156,0
+missing_hole_01.pgm,fail,missing_hole,1,120,70,3,0,0.9468,0
+missing_hole_02.pgm,fail,missing_hole,1,120,70,3,0,0.9468,0
+scratch_01.pgm,fail,scratch,1,120,70,4,0,0.912,0
+scratch_02.pgm,fail,scratch,1,120,70,4,0,0.912,0

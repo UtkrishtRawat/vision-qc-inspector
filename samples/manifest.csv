@@ -1,0 +1,13 @@
+filename,ground_truth,seed
+clean_01.pgm,clean,42
+clean_02.pgm,clean,59
+scratch_01.pgm,scratch,76
+scratch_02.pgm,scratch,93
+dent_blob_01.pgm,dent_blob,110
+dent_blob_02.pgm,dent_blob,127
+missing_hole_01.pgm,missing_hole,144
+missing_hole_02.pgm,missing_hole,161
+extra_hole_01.pgm,extra_hole,178
+extra_hole_02.pgm,extra_hole,195
+edge_damage_01.pgm,edge_damage,212
+edge_damage_02.pgm,edge_damage,229
